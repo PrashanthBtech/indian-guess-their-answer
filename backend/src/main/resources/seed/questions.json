@@ -1,0 +1,181 @@
+[
+  {
+    "category": "Festivals",
+    "question": "Name a famous Indian festival",
+    "answers": [
+      {"text": "Diwali", "points": 38, "aliases": ["deepavali", "dipawali", "deepawali"]},
+      {"text": "Holi", "points": 24, "aliases": ["festival of colours", "festival of colors"]},
+      {"text": "Eid", "points": 12, "aliases": ["eid ul fitr", "id", "bakrid", "eid mubarak"]},
+      {"text": "Ganesh Chaturthi", "points": 8, "aliases": ["vinayaka chavithi", "ganesh", "vinayaka chaturthi"]},
+      {"text": "Dussehra", "points": 7, "aliases": ["dasara", "dasera", "vijayadashami"]},
+      {"text": "Pongal", "points": 6, "aliases": []},
+      {"text": "Navratri", "points": 5, "aliases": ["navaratri", "dandiya", "garba"]}
+    ]
+  },
+  {
+    "category": "Festivals",
+    "question": "Name something people do during Diwali",
+    "answers": [
+      {"text": "Burst crackers", "points": 34, "aliases": ["crackers", "fireworks", "firecrackers", "light crackers"]},
+      {"text": "Light diyas", "points": 22, "aliases": ["diya", "diyas", "lamps", "light lamps", "light candles"]},
+      {"text": "Eat sweets", "points": 18, "aliases": ["sweets", "mithai", "eat mithai"]},
+      {"text": "Clean the house", "points": 10, "aliases": ["cleaning", "clean house", "house cleaning"]},
+      {"text": "Wear new clothes", "points": 9, "aliases": ["new clothes", "shopping"]},
+      {"text": "Worship Lakshmi", "points": 7, "aliases": ["lakshmi puja", "lakshmi pooja", "puja", "pooja"]}
+    ]
+  },
+  {
+    "category": "Festivals",
+    "question": "Name something people do on Holi",
+    "answers": [
+      {"text": "Play with colours", "points": 45, "aliases": ["colours", "colors", "play colours", "play colors", "throw colours", "gulal", "rang"]},
+      {"text": "Drink thandai", "points": 18, "aliases": ["thandai", "bhang", "drink bhang"]},
+      {"text": "Eat gujiya", "points": 15, "aliases": ["gujiya", "gujia", "sweets"]},
+      {"text": "Dance", "points": 12, "aliases": ["dancing", "dj", "music"]},
+      {"text": "Holika Dahan", "points": 10, "aliases": ["burn holika", "bonfire", "holika"]}
+    ]
+  },
+  {
+    "category": "Festivals",
+    "question": "Name a festival celebrated in South India",
+    "answers": [
+      {"text": "Pongal", "points": 28, "aliases": []},
+      {"text": "Onam", "points": 25, "aliases": []},
+      {"text": "Ugadi", "points": 17, "aliases": ["yugadi"]},
+      {"text": "Sankranti", "points": 15, "aliases": ["makar sankranti", "sankranthi", "bhogi"]},
+      {"text": "Vinayaka Chavithi", "points": 8, "aliases": ["ganesh chaturthi", "ganesh chavithi", "ganesh"]},
+      {"text": "Vishu", "points": 7, "aliases": []}
+    ]
+  },
+  {
+    "category": "Festivals",
+    "question": "Name something people do on Independence Day",
+    "answers": [
+      {"text": "Hoist the flag", "points": 40, "aliases": ["flag hoisting", "raise flag", "flag", "hoist flag", "unfurl flag"]},
+      {"text": "Sing the national anthem", "points": 22, "aliases": ["national anthem", "jana gana mana", "anthem"]},
+      {"text": "Wear tricolour", "points": 14, "aliases": ["tricolor", "tricolour", "wear tricolor"]},
+      {"text": "Distribute sweets", "points": 10, "aliases": ["sweets", "eat sweets", "laddu"]},
+      {"text": "Watch the parade", "points": 9, "aliases": ["parade", "red fort", "watch parade"]},
+      {"text": "Fly kites", "points": 5, "aliases": ["kites", "kite flying", "patang"]}
+    ]
+  },
+  {
+    "category": "Food",
+    "question": "Name a popular Indian street food",
+    "answers": [
+      {"text": "Pani puri", "points": 30, "aliases": ["golgappa", "gol gappa", "puchka", "panipuri"]},
+      {"text": "Samosa", "points": 20, "aliases": ["samosas"]},
+      {"text": "Vada pav", "points": 15, "aliases": ["vadapav", "wada pav"]},
+      {"text": "Pav bhaji", "points": 13, "aliases": ["pavbhaji"]},
+      {"text": "Chaat", "points": 12, "aliases": ["bhel puri", "bhelpuri", "sev puri", "aloo chaat"]},
+      {"text": "Momos", "points": 10, "aliases": ["momo", "dumplings"]}
+    ]
+  },
+  {
+    "category": "Food",
+    "question": "Name a popular Indian breakfast",
+    "answers": [
+      {"text": "Idli", "points": 30, "aliases": ["idly", "idlis"]},
+      {"text": "Dosa", "points": 28, "aliases": ["dose", "masala dosa", "dosai"]},
+      {"text": "Poha", "points": 14, "aliases": ["pohe"]},
+      {"text": "Paratha", "points": 12, "aliases": ["aloo paratha", "parantha"]},
+      {"text": "Upma", "points": 9, "aliases": ["uppuma", "uppit"]},
+      {"text": "Puri", "points": 7, "aliases": ["poori", "puri bhaji"]}
+    ]
+  },
+  {
+    "category": "Food",
+    "question": "Name something served with biryani",
+    "answers": [
+      {"text": "Raita", "points": 45, "aliases": ["curd", "curd raita", "onion raita"]},
+      {"text": "Salan", "points": 15, "aliases": ["mirchi ka salan", "mirchi salan"]},
+      {"text": "Onions", "points": 12, "aliases": ["onion", "sliced onions"]},
+      {"text": "Boiled egg", "points": 12, "aliases": ["egg", "eggs", "boiled eggs"]},
+      {"text": "Papad", "points": 9, "aliases": ["papadam", "pappad", "appalam"]},
+      {"text": "Lemon", "points": 7, "aliases": ["lime", "nimbu"]}
+    ]
+  },
+  {
+    "category": "Cricket",
+    "question": "Name a famous Indian cricketer",
+    "answers": [
+      {"text": "Virat Kohli", "points": 34, "aliases": ["kohli", "virat"]},
+      {"text": "Sachin Tendulkar", "points": 30, "aliases": ["sachin", "tendulkar"]},
+      {"text": "MS Dhoni", "points": 20, "aliases": ["dhoni", "mahendra singh dhoni", "msd", "mahi"]},
+      {"text": "Rohit Sharma", "points": 10, "aliases": ["rohit"]},
+      {"text": "Kapil Dev", "points": 6, "aliases": ["kapil"]}
+    ]
+  },
+  {
+    "category": "Cricket",
+    "question": "Name an IPL team",
+    "answers": [
+      {"text": "Chennai Super Kings", "points": 25, "aliases": ["csk", "chennai"]},
+      {"text": "Mumbai Indians", "points": 25, "aliases": ["mi", "mumbai"]},
+      {"text": "Royal Challengers Bengaluru", "points": 20, "aliases": ["rcb", "royal challengers bangalore", "bangalore", "bengaluru"]},
+      {"text": "Kolkata Knight Riders", "points": 15, "aliases": ["kkr", "kolkata"]},
+      {"text": "Sunrisers Hyderabad", "points": 8, "aliases": ["srh", "sunrisers", "hyderabad"]},
+      {"text": "Rajasthan Royals", "points": 7, "aliases": ["rr", "rajasthan"]}
+    ]
+  },
+  {
+    "category": "Travel",
+    "question": "Name a famous tourist place in India",
+    "answers": [
+      {"text": "Taj Mahal", "points": 40, "aliases": ["taj", "tajmahal", "agra"]},
+      {"text": "Goa", "points": 20, "aliases": []},
+      {"text": "Kerala", "points": 12, "aliases": ["munnar", "alleppey", "backwaters"]},
+      {"text": "Jaipur", "points": 10, "aliases": ["pink city", "hawa mahal"]},
+      {"text": "Kashmir", "points": 10, "aliases": ["srinagar", "gulmarg"]},
+      {"text": "Varanasi", "points": 8, "aliases": ["kashi", "banaras", "benaras"]}
+    ]
+  },
+  {
+    "category": "Daily Life",
+    "question": "Name something found in almost every Indian home",
+    "answers": [
+      {"text": "Pressure cooker", "points": 28, "aliases": ["cooker"]},
+      {"text": "Tea", "points": 26, "aliases": ["chai", "tea powder"]},
+      {"text": "Pickle", "points": 18, "aliases": ["achar", "pickles", "avakaya"]},
+      {"text": "Steel utensils", "points": 12, "aliases": ["steel plates", "steel vessels", "steel dabba", "steel glass"]},
+      {"text": "Mixer grinder", "points": 10, "aliases": ["mixie", "mixer", "grinder"]},
+      {"text": "Pooja room", "points": 6, "aliases": ["puja room", "mandir", "temple", "god photos"]}
+    ]
+  },
+  {
+    "category": "Daily Life",
+    "question": "Name a way people commute in India",
+    "answers": [
+      {"text": "Bike", "points": 30, "aliases": ["motorcycle", "two wheeler", "scooter", "scooty"]},
+      {"text": "Bus", "points": 25, "aliases": ["buses", "city bus"]},
+      {"text": "Metro", "points": 15, "aliases": ["train", "metro train", "local train"]},
+      {"text": "Auto rickshaw", "points": 12, "aliases": ["auto", "rickshaw"]},
+      {"text": "Walk", "points": 10, "aliases": ["walking", "on foot"]},
+      {"text": "Car", "points": 8, "aliases": ["cab", "taxi"]}
+    ]
+  },
+  {
+    "category": "Bollywood",
+    "question": "Name a famous Bollywood actor",
+    "answers": [
+      {"text": "Shah Rukh Khan", "points": 35, "aliases": ["srk", "shahrukh khan", "shahrukh", "shah rukh"]},
+      {"text": "Amitabh Bachchan", "points": 25, "aliases": ["amitabh", "big b", "bachchan"]},
+      {"text": "Salman Khan", "points": 15, "aliases": ["salman", "bhai"]},
+      {"text": "Aamir Khan", "points": 12, "aliases": ["aamir", "amir khan"]},
+      {"text": "Akshay Kumar", "points": 8, "aliases": ["akshay"]},
+      {"text": "Ranveer Singh", "points": 5, "aliases": ["ranveer"]}
+    ]
+  },
+  {
+    "category": "Bollywood",
+    "question": "Name something almost every Bollywood movie has",
+    "answers": [
+      {"text": "Songs", "points": 35, "aliases": ["song", "music"]},
+      {"text": "Dance", "points": 20, "aliases": ["dances", "dancing"]},
+      {"text": "Romance", "points": 18, "aliases": ["love story", "love", "love song"]},
+      {"text": "Fight scene", "points": 12, "aliases": ["action", "fights", "fighting", "fight"]},
+      {"text": "Drama", "points": 8, "aliases": ["emotion", "emotional scenes"]},
+      {"text": "Interval", "points": 7, "aliases": ["intermission"]}
+    ]
+  }
+]
